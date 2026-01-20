@@ -51,6 +51,18 @@ npm run prod
 # 4. Subir carpeta deploy/ vía FTP
 ```
 
+### El Flag `-SkipBuild`:
+
+| Flag | Comportamiento |
+|------|----------------|
+| Sin flag | Ejecuta `npm run prod` automáticamente antes de copiar |
+| `-SkipBuild` | NO ejecuta `npm run prod`, asume que ya lo hiciste |
+
+**Útil cuando:**
+- Ya tienes `npm run watch` corriendo
+- Ya ejecutaste `npm run prod` manualmente
+- Solo quieres reorganizar archivos sin recompilar
+
 ### Estructura de Producción
 
 ```
